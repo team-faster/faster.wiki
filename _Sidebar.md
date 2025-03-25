@@ -5,7 +5,7 @@
 ### Design Artifacts:설계산출물
 - [api](https://github.com/team-faster/faster/wiki/api)
 - [erd]() 이미지 지은
-- [architecture]() 이미지 지은
+- [architecture](https://github.com/team-faster/faster/wiki/architecture)
 - ### convention
    - [commit message convention](https://github.com/team-faster/faster/wiki/commit-message-convention)
    - [git flow]() 이미지
