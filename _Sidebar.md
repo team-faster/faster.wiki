@@ -11,7 +11,7 @@
    - [git flow]() 이미지
    - [package structure]() 지은
 - ### [global concerns]() 각자
-   - [페이지]() 
+   - [AOP를 활용한 권한 체크](https://github.com/team-faster/faster/wiki/AOP%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EA%B6%8C%ED%95%9C%EC%B2%B4%ED%81%AC) 
    - [페이지]()
 ### [Requirements:요구사항]() 지은
 ### Troubleshooting:트러블슈팅 각자
