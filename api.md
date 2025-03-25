@@ -1,10 +1,10 @@
-### 📥메세지
+### 📥메세지(Message API)
 | Method | Endpoint | Description |
 | --- | --- | --- |
 | POST | /interal/messages | 내부 메세지 생성 |
 | GET | /internal/messages | 내부 메세지 조회 |
 
-### 🚢배송
+### 🚢배송 (Delivery API)
 | Method | Endpoint | Description |
 | --- | --- | --- |
 | GET | /api/deliveries | 배송 검색 |
@@ -16,7 +16,7 @@
 | POST | /internal/deliveries | 내부 배송 생성 |
 | PATCH | /internal/deliveries/{deliveryId} | 내부 배송 조회 |
 
-### 🤸배송담당자
+### 🤸배송담당자 (DeliveryManager API)
 | Method | Endpoint | Description |
 | --- | --- | --- |
 | GET | /api/delivery-managers | 배송 담당자 검색 |
@@ -26,7 +26,7 @@
 | DELETE | /api/delivery-managers/{deliveryManagerId} | 배송 담당자 삭제 |
 | GET | /internal/delivery-managers/{deliveryManagersId} | 내부 배송 담당자 조회 |
 
-### 🎁상품
+### 🎁상품 (Product API)
 | Method | Endpoint | Description |
 | --- | --- | --- |
 | GET | /api/products | 상품 검색 |
@@ -39,7 +39,7 @@
 | PATCH | /internal/products/hub | 내부 상품 허브 수정 |
 | DELETE | /internal/products | 내부 상품 삭제 |
 
-### 🏢업체
+### 🏢업체 (Company API)
 | Method | Endpoint | Description |
 | --- | --- | --- |
 | GET | /api/companies | 업체 검색 |
@@ -50,7 +50,7 @@
 | GET | /internal/companies/{companyId} | 내부 업체 조회(업체 아이디 기준) |
 | GET | /internal/companies/managers/{companyManagerId} | 내부 업체 조회(업체 매니저 아이디 기준) |
 
-### 🛒주문
+### 🛒주문 (Order API)
 | Method | Endpoint | Description |
 | --- | --- | --- |
 | GET | /api/orders | 주문 검색 |
@@ -62,7 +62,7 @@
 | PATCH | /internal/orders/{orderId}/confirm | 내부 주문 확정 |
 | PATCH | /internal/orders/{orderId}/status | 내부 주문 상태 수정 |
 
-### 🏗️허브
+### 🏗️허브 (Hub API)
 | Method | Endpoint | Description |
 | --- | --- | --- |
 | POST | /api/hubs | 허브 생성 |
@@ -74,7 +74,7 @@
 | GET | /internal/hubs |  |
 | GET | /internal/hubs | Yes |
 
-### 👪회원
+### 👪회원 (Member API)
 | Method | Endpoint | Description |
 | --- | --- | --- |
 | GET | /api/users | 회원 검색 |
