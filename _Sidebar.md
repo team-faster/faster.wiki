@@ -8,7 +8,7 @@
 - [architecture](https://github.com/team-faster/faster/wiki/architecture)
 - ### convention
    - [commit message convention](https://github.com/team-faster/faster/wiki/commit-message-convention)
-   - [git flow]() 
+   - [git flow](https://github.com/team-faster/faster/wiki/git-flow) 
    - [package structure]() 
 - ### [global concerns]() 
    - [AOP를 활용한 권한 체크](https://github.com/team-faster/faster/wiki/AOP%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EA%B6%8C%ED%95%9C%EC%B2%B4%ED%81%AC) 
