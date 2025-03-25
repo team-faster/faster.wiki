@@ -3,7 +3,7 @@
 ### [Skiils:기술](https://github.com/team-faster/faster/wiki/Skiils:%EA%B8%B0%EC%88%A0) 지은
 ### [How to Execute the Project:실행 방법]() 
 ### Design Artifacts:설계산출물
-- [api]() 하온
+- [api](https://github.com/team-faster/faster/wiki/api)
 - [erd]() 이미지 지은
 - [architecture]() 이미지 지은
 - ### convention
