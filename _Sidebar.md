@@ -7,7 +7,7 @@
 - [erd]() 이미지 지은
 - [architecture]() 이미지 지은
 - ### convention
-   - [commit message convent]() 하온
+   - [commit message convention]() 하온
    - [git flow]() 이미지
    - [package structure]() 지은
 - ### [global concerns]() 각자
