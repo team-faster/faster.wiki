@@ -9,12 +9,12 @@
 - ### convention
    - [commit message convent]() 하온
    - [git flow]() 이미지
-   - [package structure]() 하온
-- ### [global concerns]()
-   - [페이지]()
+   - [package structure]() 지은
+- ### [global concerns]() 각자
+   - [페이지]() 
    - [페이지]()
 ### [Requirements:요구사항]() 지은
-### Troubleshooting:트러블슈팅
+### Troubleshooting:트러블슈팅 각자
 - [페이지]()
 - [페이지]()
 ### [Team Member Introduction&Retrospective:팀원소개&회고]()
