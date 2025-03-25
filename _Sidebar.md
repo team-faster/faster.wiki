@@ -7,7 +7,7 @@
 - [erd]() 이미지 지은
 - [architecture]() 이미지 지은
 - ### convention
-   - [commit message convention]() 하온
+   - [commit message convention](https://github.com/team-faster/faster/wiki/commit-message-convention)
    - [git flow]() 이미지
    - [package structure]() 지은
 - ### [global concerns]() 각자
