@@ -15,6 +15,6 @@
    - [페이지]()
 ### [Requirements:요구사항]() 지은
 ### Troubleshooting:트러블슈팅 각자
-- [페이지]()
+- [데이터 정렬을 통한 데드락 회피](https://github.com/team-faster/faster/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%95%EB%A0%AC%EC%9D%84-%ED%86%B5%ED%95%9C-%EB%8D%B0%EB%93%9C%EB%9D%BD-%ED%9A%8C%ED%94%BC)
 - [페이지]()
 ### [Team Member Introduction&Retrospective:팀원소개&회고]()
