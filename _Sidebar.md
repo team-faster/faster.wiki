@@ -13,7 +13,7 @@
 - ### global concerns
    - [AOP를 활용한 권한 체크](https://github.com/team-faster/faster/wiki/AOP%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EA%B6%8C%ED%95%9C%EC%B2%B4%ED%81%AC)
    - [Auditing](https://github.com/team-faster/faster/wiki/Auditing)
-   - [공통 예외 처리]()
+   - [공통 예외 처리](https://github.com/team-faster/faster/wiki/%EA%B3%B5%ED%86%B5-%EC%98%88%EC%99%B8-%EC%B2%98%EB%A6%AC)
    - [유저 정보 파싱]()
 ### Troubleshooting:트러블슈팅 
 - [데이터 정렬을 통한 데드락 회피](https://github.com/team-faster/faster/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%95%EB%A0%AC%EC%9D%84-%ED%86%B5%ED%95%9C-%EB%8D%B0%EB%93%9C%EB%9D%BD-%ED%9A%8C%ED%94%BC)
