@@ -4,7 +4,7 @@
 ### [How to Execute the Project:실행 방법](https://github.com/team-faster/faster/wiki/How-to-Execute-the-Project:%EC%8B%A4%ED%96%89-%EB%B0%A9%EB%B2%95) 
 ### Design Artifacts:설계산출물
 - [api](https://github.com/team-faster/faster/wiki/api)
-- [erd]() 이미지 지은
+- [erd](https://github.com/team-faster/faster/wiki/erd)
 - [architecture](https://github.com/team-faster/faster/wiki/architecture)
 - ### convention
    - [commit message convention](https://github.com/team-faster/faster/wiki/commit-message-convention)
