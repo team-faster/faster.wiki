@@ -12,7 +12,7 @@
    - [package structure](https://github.com/team-faster/faster/wiki/DDD-%EA%B3%84%EC%B8%B5-%EA%B5%AC%EC%A1%B0) 
 - ### global concerns
    - [AOP를 활용한 권한 체크](https://github.com/team-faster/faster/wiki/AOP%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EA%B6%8C%ED%95%9C%EC%B2%B4%ED%81%AC)
-   - [Auditing]()
+   - [Auditing](https://github.com/team-faster/faster/wiki/Auditing)
    - [공통 예외 처리]()
    - [유저 정보 파싱]()
 ### Troubleshooting:트러블슈팅 
