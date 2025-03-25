@@ -50,7 +50,7 @@
 
 -   AuthCheckAspect.java
 
-```
+```java
 @Aspect
 @Component
 @Slf4j(topic="AUTH CHECK::")
@@ -86,7 +86,7 @@ public class AuthCheckAspect {
 
 -   AuthCheck.java
 
-```
+```java
 @Retention(RetentionPolicy.RUNTIME)
 @Target(ElementType.METHOD)
 public @interface AuthCheck {
