@@ -1,6 +1,6 @@
 ## [HOME]()
 ### [Instroduction:소개](https://github.com/team-faster/faster/wiki)
-### [Skiils:기술]()
+### [Skiils:기술](https://github.com/team-faster/faster/wiki/Skiils:%EA%B8%B0%EC%88%A0)
 ### [How to Execute the Project:실행 방법]()
 ### Design Artifacts:설계산출물
 - [api]()
