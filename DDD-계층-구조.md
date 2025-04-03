@@ -1,5 +1,5 @@
 ```
-└── service
+└── micro service
     ├── OrderApplication.java
     └── app
         ├── global
